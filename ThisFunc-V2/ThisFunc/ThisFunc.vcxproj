@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{efde92f6-fe72-4f52-8ec1-19c836ad89b3}</ProjectGuid>
+    <RootNamespace>ThisFunc</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)ThisFunc\$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)ThisFunc\$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Interpretator\Core\Data\Data.cpp" />
+    <ClCompile Include="Interpretator\Core\Declaration\Declaration.cpp" />
+    <ClCompile Include="Interpretator\Core\Expression\Expression.cpp" />
+    <ClCompile Include="Interpretator\Core\Function\Function.cpp" />
+    <ClCompile Include="Interpretator\Core\Variable\Variable.cpp" />
+    <ClCompile Include="Interpretator\DataTypes\FunctionData\FunctionData.cpp" />
+    <ClCompile Include="Interpretator\DataTypes\List\List.cpp" />
+    <ClCompile Include="Interpretator\DataTypes\Number\Number.cpp" />
+    <ClCompile Include="Interpretator\Functions\AddFunction\AddFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\CosFunction\CosFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\DivFunction\DivFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\EqFunction\EqFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\FilterFunction\FilterFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\HeadFunction\HeadFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\IfFunction\IfFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\LeFunction\LeFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\ListFunction\ListFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\MapFunction\MapFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\MulFunction\MulFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\NandFunction\NandFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\PowFunction\PowFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\SinFunction\SinFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\SqrtFunction\SqrtFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\SubFunction\SubFunction.cpp" />
+    <ClCompile Include="Interpretator\Functions\TailFunction\TailFunction.cpp" />
+    <ClCompile Include="Interpretator\Interpretator.cpp" />
+    <ClCompile Include="Interpretator\Solvers\DeclarationBuilder\DeclarationBuilder.cpp" />
+    <ClCompile Include="Interpretator\Solvers\Syntax\Syntax.cpp" />
+    <ClCompile Include="Interpretator\Solvers\ExpressionBuilder\ExpressionBuilder.cpp" />
+    <ClCompile Include="Interpretator\Solvers\ExpressionSolver\ExpressionSolver.cpp" />
+    <ClCompile Include="Interpretator\Solvers\Managers\FunctionManager.cpp" />
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Interpretator\Core\Core.h" />
+    <ClInclude Include="Interpretator\Core\Data\Data.h" />
+    <ClInclude Include="Interpretator\Core\Expression\Expression.h" />
+    <ClInclude Include="Interpretator\Core\Function\Function.h" />
+    <ClInclude Include="Interpretator\Core\Variable\Variable.h" />
+    <ClInclude Include="Interpretator\DataTypes\DataTypes.h" />
+    <ClInclude Include="Interpretator\DataTypes\FunctionData\FunctionData.h" />
+    <ClInclude Include="Interpretator\DataTypes\List\List.h" />
+    <ClInclude Include="Interpretator\DataTypes\Number\Number.h" />
+    <ClInclude Include="Interpretator\Debuger\Debuger.h" />
+    <ClInclude Include="Interpretator\Exceptions\CoreException.h" />
+    <ClInclude Include="Interpretator\Exceptions\DataException.h" />
+    <ClInclude Include="Interpretator\Exceptions\Exceptions.h" />
+    <ClInclude Include="Interpretator\Exceptions\FunctionException.h" />
+    <ClInclude Include="Interpretator\Exceptions\InterpretatorException.h" />
+    <ClInclude Include="Interpretator\Exceptions\NotImplementException.h" />
+    <ClInclude Include="Interpretator\Exceptions\SolverException.h" />
+    <ClInclude Include="Interpretator\Functions\AddFunction\AddFunction.h" />
+    <ClInclude Include="Interpretator\Functions\CosFunction.h" />
+    <ClInclude Include="Interpretator\Core\Declaration\Declaration.h" />
+    <ClInclude Include="Interpretator\Functions\CosFunction\CosFunction.h" />
+    <ClInclude Include="Interpretator\Functions\DivFunction.h" />
+    <ClInclude Include="Interpretator\Functions\DivFunction\DivFunction.h" />
+    <ClInclude Include="Interpretator\Functions\EqFunction.h" />
+    <ClInclude Include="Interpretator\Functions\EqFunction\EqFunction.h" />
+    <ClInclude Include="Interpretator\Functions\FilterFunction.h" />
+    <ClInclude Include="Interpretator\Functions\FilterFunction\FilterFunction.h" />
+    <ClInclude Include="Interpretator\Functions\Functions.h" />
+    <ClInclude Include="Interpretator\Functions\HeadFunction.h" />
+    <ClInclude Include="Interpretator\Functions\HeadFunction\HeadFunction.h" />
+    <ClInclude Include="Interpretator\Functions\IfFunction.h" />
+    <ClInclude Include="Interpretator\Functions\IfFunction\IfFunction.h" />
+    <ClInclude Include="Interpretator\Functions\LeFunction.h" />
+    <ClInclude Include="Interpretator\Functions\LeFunction\LeFunction.h" />
+    <ClInclude Include="Interpretator\Functions\ListFunction.h" />
+    <ClInclude Include="Interpretator\Functions\ListFunction\ListFunction.h" />
+    <ClInclude Include="Interpretator\Functions\MapFunction.h" />
+    <ClInclude Include="Interpretator\Functions\MapFunction\MapFunction.h" />
+    <ClInclude Include="Interpretator\Functions\MulFunction.h" />
+    <ClInclude Include="Interpretator\Functions\MulFunction\MulFunction.h" />
+    <ClInclude Include="Interpretator\Functions\NandFunction.h" />
+    <ClInclude Include="Interpretator\Functions\NandFunction\NandFunction.h" />
+    <ClInclude Include="Interpretator\Functions\PowFunction.h" />
+    <ClInclude Include="Interpretator\Functions\PowFunction\PowFunction.h" />
+    <ClInclude Include="Interpretator\Functions\SinFunction.h" />
+    <ClInclude Include="Interpretator\Functions\SinFunction\SinFunction.h" />
+    <ClInclude Include="Interpretator\Functions\SqrtFunction.h" />
+    <ClInclude Include="Interpretator\Functions\SqrtFunction\SqrtFunction.h" />
+    <ClInclude Include="Interpretator\Functions\SubFunction.h" />
+    <ClInclude Include="Interpretator\Functions\SubFunction\SubFunction.h" />
+    <ClInclude Include="Interpretator\Functions\TailFunction.h" />
+    <ClInclude Include="Interpretator\Functions\TailFunction\TailFunction.h" />
+    <ClInclude Include="Interpretator\Includes.h" />
+    <ClInclude Include="Interpretator\Interpretator.h" />
+    <ClInclude Include="Interpretator\Solvers\DeclarationBuilder\DeclarationBuilder.h" />
+    <ClInclude Include="Interpretator\Solvers\ExpressionBuilder\ExpressionBuilder.h" />
+    <ClInclude Include="Interpretator\Solvers\ExpressionSolver\ExpressionSolver.h" />
+    <ClInclude Include="Interpretator\Solvers\Managers\FunctionManager.h" />
+    <ClInclude Include="Interpretator\Solvers\Structures\SyntaxNode\SyntaxNode.h" />
+    <ClInclude Include="Interpretator\Solvers\Utils\Utils.h" />
+    <ClInclude Include="Interpretator\Solvers\Solvers.h" />
+    <ClInclude Include="Interpretator\Solvers\Structures\SyntaxTree\SyntaxTree.h" />
+    <ClInclude Include="Interpretator\Solvers\Structures\Structures.h" />
+    <ClInclude Include="Interpretator\Solvers\Syntax\Syntax.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Interpretator\Debuger\Debuger.inl" />
+    <None Include="Interpretator\Solvers\Structures\SyntaxTree\SyntaxTree.inl" />
+    <None Include="Interpretator\Solvers\Structures\SyntaxNode\SyntaxNode.inl" />
+    <None Include="Interpretator\Solvers\Utils\Utils.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="input.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
